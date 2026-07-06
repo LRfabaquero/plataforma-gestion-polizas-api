@@ -14,12 +14,9 @@ Sistema de gestión de pólizas de arrendamiento (Individuales y Colectivas).
 4. [Ejecución Paso a Paso](#-ejecución-paso-a-paso)
 5. [Verificación del Funcionamiento](#-verificación-del-funcionamiento)
 6. [Catálogo de Endpoints](#-catálogo-de-endpoints)
-7. [Pruebas con curl](#-pruebas-con-curl)
 8. [Pruebas con Postman](#-pruebas-con-postman)
 9. [Base de Datos H2](#-base-de-datos-h2)
 10. [Estructura del Proyecto](#-estructura-del-proyecto)
-11. [Decisiones Técnicas](#-decisiones-técnicas)
-12. [Solución de Problemas](#-solución-de-problemas)
 
 ---
 
